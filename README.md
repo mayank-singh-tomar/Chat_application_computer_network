@@ -26,17 +26,6 @@ Choose a username
 Send messages
 Receive messages
 
-Project Structure
-chat-app
-│
-├── server
-│   └── server.py
-│
-├── client
-│   └── client.py
-│
-└── README.md
-
 How to Run
 Start Server
 cd server
